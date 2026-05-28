@@ -126,6 +126,11 @@ export default function LandingPage() {
       ]}
       title="مجموعاتنا المميزة"
       description="تصفح أحدث وأفخم تشكيلات الذهب والمجوهرات التي اخترناها لك بعناية فائقة."
+      buttons={[
+        {
+          text: "عرض الكل",          onClick: () => alert('سيتم فتح صفحة / نافذة عرض كل المنتجات هنا'),
+        },
+      ]}
       containerClassName="mx-auto px-4 sm:px-6 lg:px-8"
       gridClassName="grid sm:grid-cols-2 md:grid-cols-3 gap-6 lg:gap-8"
     />
@@ -194,6 +199,11 @@ export default function LandingPage() {
       ]}
       title="لماذا يثق بنا عملاؤنا؟"
       description="شهادات من عملائنا الكرام تعكس أمانتنا، جودة خدماتنا، والتزامنا بأعلى معايير التعامل."
+      buttons={[
+        {
+          text: "عرض الكل",          onClick: () => alert('سيتم فتح صفحة / نافذة عرض كل آراء العملاء هنا'),
+        },
+      ]}
       containerClassName="mx-auto px-4 sm:px-6 lg:px-8"
       carouselClassName="lg:px-12 xl:px-24"
     />
