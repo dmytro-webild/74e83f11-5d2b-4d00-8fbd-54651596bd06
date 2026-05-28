@@ -212,7 +212,6 @@ export default function LandingPage() {
       buttonAnimation="none"
       imageSrc="http://img.b2bpic.net/free-photo/brno-city-map-seen-through-magnifying-glass_23-2147837101.jpg"
       imageAlt="موقع محل مجوهرات أبو ضيف الله على الخريطة"
-      containerClassName="mx-auto px-4 sm:px-6 lg:px-8"
     />
   </div>
 
