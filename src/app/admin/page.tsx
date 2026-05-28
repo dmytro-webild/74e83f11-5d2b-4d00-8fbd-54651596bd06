@@ -6,6 +6,7 @@ import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloating
 import FeatureCardNine from '@/components/sections/feature/FeatureCardNine';
 import MetricCardSeven from '@/components/sections/metrics/MetricCardSeven';
 import FooterBase from '@/components/sections/footer/FooterBase';
+import { Package, DollarSign, Activity, Phone } from 'lucide-react';
 
 const navItems = [
   { name: "الرئيسية", id: "/" },
@@ -50,16 +51,16 @@ export default function AdminPage() {
             description="إدارة شاملة لمتجرك ومراقبة الأداء بفعالية وسهولة."
             features={[
               {
-                title: "إدارة المنتجات",                imageSrc: "http://img.b2bpic.net/free-photo/sophisticated-tea-party-assortment_23-2149045913.jpg",                imageAlt: "wide range of luxury gold jewelry collection"
+                title: "إدارة المنتجات",                icon: Package
               },
               {
-                title: "تحديث أسعار الذهب",                imageSrc: "http://img.b2bpic.net/free-photo/luxury-vintage-broadcast-radio-receiver-flowers_23-2148695306.jpg",                imageAlt: "wide range of luxury gold jewelry collection"
+                title: "تحديث أسعار الذهب",                icon: DollarSign
               },
               {
-                title: "سجل الأنشطة",                imageSrc: "http://img.b2bpic.net/free-photo/view-luxurious-golden-ring-with-dry-plant_23-2150329707.jpg",                imageAlt: "wide range of luxury gold jewelry collection"
+                title: "سجل الأنشطة",                icon: Activity
               },
               {
-                title: "إدارة معلومات الاتصال",                imageSrc: "http://img.b2bpic.net/free-photo/abstract-gold-chain-presentation-rocks_52683-91626.jpg",                imageAlt: "wide range of luxury gold jewelry collection"
+                title: "إدارة معلومات الاتصال",                icon: Phone
               }
             ]}
           />
