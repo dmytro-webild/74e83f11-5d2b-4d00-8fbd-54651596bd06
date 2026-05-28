@@ -72,7 +72,7 @@ export default function LandingPage() {
         {
           title: "تحديث أسعار الذهب",
           icon: DollarSign,
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-vintage-broadcast-radio-receiver-flowers_23-2148695306.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-vintage-broadcast-radio-receiver-flowers_23-2148695306.jpg?_wi=2",
           imageAlt: "wide range of luxury gold jewelry collection",
         },
         {

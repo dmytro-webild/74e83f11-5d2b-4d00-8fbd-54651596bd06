@@ -117,7 +117,7 @@ export default function LandingPage() {
         },
       ]}
       buttonAnimation="none"
-      imageSrc="http://img.b2bpic.net/free-photo/luxury-vintage-broadcast-radio-receiver-flowers_23-2148695306.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/luxury-vintage-broadcast-radio-receiver-flowers_23-2148695306.jpg?_wi=1"
       imageAlt="عرض فاخر للمجوهرات الذهبية"
       showBlur={true}
       textPosition="bottom"
