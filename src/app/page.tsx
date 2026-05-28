@@ -4,7 +4,7 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FeatureCardTwentyThree from '@/components/sections/feature/FeatureCardTwentyThree';
-import FooterBase from '@/components/sections/footer/FooterBase';
+import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 import HeroOverlayTestimonial from '@/components/sections/hero/HeroOverlayTestimonial';
 import MediaAbout from '@/components/sections/about/MediaAbout';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
@@ -32,13 +32,13 @@ export default function LandingPage() {
         {
           name: "الرئيسية",          id: "/"},
         {
-          name: "المنتجات",          id: "/products"},
+          name: "المنتجات",          id: "#featured-products"},
         {
-          name: "تفصيل حسب الطلب",          id: "/custom-design"},
+          name: "تفصيل حسب الطلب",          id: "#custom-jewelry-promo"},
         {
-          name: "موقعنا",          id: "/location"},
+          name: "موقعنا",          id: "#location-home"},
         {
-          name: "تواصل معنا",          id: "/contact"},
+          name: "تواصل معنا",          id: "#contact-home"},
       ]}
       brandName="مجوهرات أبو ضيف الله"
       button={{
@@ -47,7 +47,7 @@ export default function LandingPage() {
     />
   </div>
 
-  <div id="hero" data-section="hero">
+  <div id="hero" data-section="hero" className="py-16 md:py-24">
       <HeroOverlayTestimonial
       title="ذهب يليق بثقتك وذوقك"
       description="مجوهرات أبو ضيف الله — ذهب، مجوهرات، وتفصيل حسب الطلب بأمانة ووضوح."
@@ -72,7 +72,7 @@ export default function LandingPage() {
       tagAnimation="none"
       buttons={[
         {
-          text: "تصفّح المنتجات",          href: "/products"},
+          text: "تصفّح المنتجات",          href: "#featured-products"},
         {
           text: "طلب وتفصيل وحجز الآن",          onClick: () => alert('Reservation modal for general inquiry should open here'),
         },
@@ -82,10 +82,11 @@ export default function LandingPage() {
       imageAlt="عرض فاخر للمجوهرات الذهبية"
       showBlur={true}
       textPosition="bottom"
+      containerClassName="mx-auto px-4 sm:px-6 lg:px-8"
     />
   </div>
 
-  <div id="featured-products" data-section="featured-products">
+  <div id="featured-products" data-section="featured-products" className="py-16 md:py-24">
       <ProductCardTwo
       animationType="slide-up"
       textboxLayout="default"
@@ -125,10 +126,12 @@ export default function LandingPage() {
       ]}
       title="مجموعاتنا المميزة"
       description="تصفح أحدث وأفخم تشكيلات الذهب والمجوهرات التي اخترناها لك بعناية فائقة."
+      containerClassName="mx-auto px-4 sm:px-6 lg:px-8"
+      gridClassName="grid sm:grid-cols-2 md:grid-cols-3 gap-6 lg:gap-8"
     />
   </div>
 
-  <div id="custom-jewelry-promo" data-section="custom-jewelry-promo">
+  <div id="custom-jewelry-promo" data-section="custom-jewelry-promo" className="py-16 md:py-24">
       <FeatureCardTwentyThree
       animationType="slide-up"
       textboxLayout="default"
@@ -154,10 +157,12 @@ export default function LandingPage() {
           text: "ابدأ طلب التفصيل",          onClick: () => alert('Reservation modal for custom order should open here'),
         },
       ]}
+      containerClassName="mx-auto px-4 sm:px-6 lg:px-8"
+      gridClassName="grid sm:grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8"
     />
   </div>
 
-  <div id="trust-testimonial" data-section="trust-testimonial">
+  <div id="trust-testimonial" data-section="trust-testimonial" className="py-16 md:py-24">
       <TestimonialCardSixteen
       animationType="slide-up"
       textboxLayout="default"
@@ -189,10 +194,12 @@ export default function LandingPage() {
       ]}
       title="لماذا يثق بنا عملاؤنا؟"
       description="شهادات من عملائنا الكرام تعكس أمانتنا، جودة خدماتنا، والتزامنا بأعلى معايير التعامل."
+      containerClassName="mx-auto px-4 sm:px-6 lg:px-8"
+      carouselClassName="lg:px-12 xl:px-24"
     />
   </div>
 
-  <div id="location-home" data-section="location-home">
+  <div id="location-home" data-section="location-home" className="py-16 md:py-24">
       <MediaAbout
       useInvertedBackground={false}
       title="موقع مجوهرات أبو ضيف الله"
@@ -205,10 +212,11 @@ export default function LandingPage() {
       buttonAnimation="none"
       imageSrc="http://img.b2bpic.net/free-photo/brno-city-map-seen-through-magnifying-glass_23-2147837101.jpg"
       imageAlt="موقع محل مجوهرات أبو ضيف الله على الخريطة"
+      containerClassName="mx-auto px-4 sm:px-6 lg:px-8"
     />
   </div>
 
-  <div id="contact-home" data-section="contact-home">
+  <div id="contact-home" data-section="contact-home" className="py-16 md:py-24">
       <ContactCenter
       useInvertedBackground={true}
       background={{
@@ -217,20 +225,21 @@ export default function LandingPage() {
       title="نسعد بخدمتكم"
       description="لا تتردد في التواصل معنا لأي استفسار، طلب تفصيل، أو حجز. فريقنا مستعد لمساعدتك.\nيرجى التأكد من السعر والوزن والعيار قبل التحويل أو الحجز."
       tagAnimation="none"
+      containerClassName="mx-auto px-4 sm:px-6 lg:px-8"
     />
   </div>
 
-  <div id="footer" data-section="footer">
-      <FooterBase
+  <div id="footer" data-section="footer" className="py-12 md:py-16">
+      <FooterBaseCard
       columns={[
         {
           title: "روابط سريعة",          items: [
             {
               label: "الرئيسية",              href: "/"},
             {
-              label: "المنتجات",              href: "/products"},
+              label: "المنتجات",              href: "#featured-products"},
             {
-              label: "تفصيل حسب الطلب",              href: "/custom-design"},
+              label: "تفصيل حسب الطلب",              href: "#custom-jewelry-promo"},
           ],
         },
         {
@@ -246,7 +255,7 @@ export default function LandingPage() {
         {
           title: "تواصل معنا",          items: [
             {
-              label: "موقعنا",              href: "/location"},
+              label: "موقعنا",              href: "#location-home"},
             {
               label: "واتساب",              href: "#"},
             {
@@ -256,6 +265,9 @@ export default function LandingPage() {
       ]}
       logoText="مجوهرات أبو ضيف الله"
       copyrightText="© 2024 مجوهرات أبو ضيف الله. جميع الحقوق محفوظة."
+      containerClassName="mx-auto px-4 sm:px-6 lg:px-8"
+      cardClassName="rounded-lg shadow-lg p-6 md:p-8 lg:p-10 bg-card/50 backdrop-blur-sm"
+      columnsClassName="grid grid-cols-1 md:grid-cols-3 gap-8"
     />
   </div>
       </ReactLenis>
