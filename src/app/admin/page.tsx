@@ -3,10 +3,10 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
-import FeatureCardNine from '@/components/sections/feature/FeatureCardNine';
+import FeatureCardTwentyThree from '@/components/sections/feature/FeatureCardTwentyThree';
 import MetricCardSeven from '@/components/sections/metrics/MetricCardSeven';
 import FooterBase from '@/components/sections/footer/FooterBase';
-import { Package, DollarSign, Activity, Phone } from 'lucide-react';
+// Removed specific Lucide icon imports (Package, DollarSign, Activity, Phone) as they are no longer used
 
 const navItems = [
   { name: "الرئيسية", id: "/" },
@@ -43,7 +43,7 @@ export default function AdminPage() {
         </div>
 
         <div id="feature" data-section="feature">
-          <FeatureCardNine
+          <FeatureCardTwentyThree
             animationType="slide-up"
             textboxLayout="default"
             useInvertedBackground={false}
@@ -51,16 +51,20 @@ export default function AdminPage() {
             description="إدارة شاملة لمتجرك ومراقبة الأداء بفعالية وسهولة."
             features={[
               {
-                title: "إدارة المنتجات",                icon: Package
+                id: "admin-feature-1",                title: "إدارة المنتجات",                tags: ["إدارة", "منتجات"],
+                imageSrc: "asset://product-catalog-hero",                imageAlt: "wide range of luxury gold jewelry collection"
               },
               {
-                title: "تحديث أسعار الذهب",                icon: DollarSign
+                id: "admin-feature-2",                title: "تحديث أسعار الذهب",                tags: ["أسعار", "ذهب"],
+                imageSrc: "asset://hero-jewelry-showcase",                imageAlt: "wide range of luxury gold jewelry collection"
               },
               {
-                title: "سجل الأنشطة",                icon: Activity
+                id: "admin-feature-3",                title: "سجل الأنشطة",                tags: ["سجل", "أنشطة"],
+                imageSrc: "asset://featured-product-1",                imageAlt: "wide range of luxury gold jewelry collection"
               },
               {
-                title: "إدارة معلومات الاتصال",                icon: Phone
+                id: "admin-feature-4",                title: "إدارة معلومات الاتصال",                tags: ["إدارة", "اتصال"],
+                imageSrc: "asset://featured-product-2",                imageAlt: "wide range of luxury gold jewelry collection"
               }
             ]}
           />
